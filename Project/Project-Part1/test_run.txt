@@ -1,0 +1,25 @@
+Python Café Project — Part 1 Test Results
+
+Test 1: Rewards Member
+- Added two lattes and one mocha.
+- Tried removing a muffin that was not in the order.
+- Checked out successfully.
+- Subtotal: $14.00
+- Discount: $1.40
+- Tax: $1.01
+- Total: $13.61
+- Result: PASS
+
+Test 2: Invalid Menu Choice
+- Entered 7 at the menu.
+- Program displayed an error message and returned to the menu.
+- Result: PASS
+
+Test 3: Non-Member Checkout
+- Added five mochas and checked out.
+- Subtotal: $25.00
+- Discount: $1.25
+- Tax: $1.90
+- Total: $25.65
+- Rewards club invitation displayed.
+- Result: PASS
